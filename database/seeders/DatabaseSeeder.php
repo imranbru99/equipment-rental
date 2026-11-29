@@ -250,5 +250,7 @@ Staff: yard tags and delivery notes."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
